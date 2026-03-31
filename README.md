@@ -143,7 +143,7 @@ Additional tools used:
 
 ##  Notes
 
-* Script 4) require **sudo access** to read system logs
+* Script 4 require **sudo access** to read system logs
 * Ensure scripts are in the correct directory before running
 
 ---
