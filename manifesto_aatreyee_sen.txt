@@ -1,0 +1,7 @@
+
+ Open Source Manifesto 
+Date: 31 March 2026
+
+For daily use, an open-source tool that I prefer to use is git.
+I believe that open source represents collaboration.
+In the future, I wish to create secure file sharing system and share it freely.
